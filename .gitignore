@@ -1,4 +1,5 @@
 node_modules/
-logs/
 .env
 .DS_Store
+
+# Logs are supposed to be hide but for this example, I am keeping them visible

@@ -1,0 +1,76 @@
+{"level":"info","message":"[MAIN] Starting","timestamp":"2025-10-29T18:38:22.554Z"}
+{"level":"info","message":"[MAIN] Server listening on port 3000","timestamp":"2025-10-29T18:38:22.579Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:27.465Z"}
+{"level":"info","message":"[COUNTER] increase 1","timestamp":"2025-10-29T18:38:27.467Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:28.880Z"}
+{"level":"info","message":"[COUNTER] read 1","timestamp":"2025-10-29T18:38:28.880Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:34.318Z"}
+{"level":"info","message":"[COUNTER] increase 2","timestamp":"2025-10-29T18:38:34.318Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:34.952Z"}
+{"level":"info","message":"[COUNTER] increase 3","timestamp":"2025-10-29T18:38:34.953Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:35.227Z"}
+{"level":"info","message":"[COUNTER] increase 4","timestamp":"2025-10-29T18:38:35.228Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:36.584Z"}
+{"level":"info","message":"[COUNTER] read 4","timestamp":"2025-10-29T18:38:36.584Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:38.175Z"}
+{"level":"info","message":"[COUNTER] increase 5","timestamp":"2025-10-29T18:38:38.176Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:38.433Z"}
+{"level":"info","message":"[COUNTER] increase 6","timestamp":"2025-10-29T18:38:38.434Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:38.679Z"}
+{"level":"info","message":"[COUNTER] increase 7","timestamp":"2025-10-29T18:38:38.679Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:38.888Z"}
+{"level":"info","message":"[COUNTER] increase 8","timestamp":"2025-10-29T18:38:38.889Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:39.072Z"}
+{"level":"info","message":"[COUNTER] increase 9","timestamp":"2025-10-29T18:38:39.072Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:40.193Z"}
+{"level":"info","message":"[COUNTER] read 9","timestamp":"2025-10-29T18:38:40.193Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-reset'","timestamp":"2025-10-29T18:38:41.670Z"}
+{"level":"info","message":"[COUNTER] zeroed 0","timestamp":"2025-10-29T18:38:41.670Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:44.591Z"}
+{"level":"info","message":"[COUNTER] increase 1","timestamp":"2025-10-29T18:38:44.591Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:44.907Z"}
+{"level":"info","message":"[COUNTER] increase 2","timestamp":"2025-10-29T18:38:44.907Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:45.166Z"}
+{"level":"info","message":"[COUNTER] increase 3","timestamp":"2025-10-29T18:38:45.167Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:45.426Z"}
+{"level":"info","message":"[COUNTER] increase 4","timestamp":"2025-10-29T18:38:45.426Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:45.637Z"}
+{"level":"info","message":"[COUNTER] increase 5","timestamp":"2025-10-29T18:38:45.637Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:45.846Z"}
+{"level":"info","message":"[COUNTER] increase 6","timestamp":"2025-10-29T18:38:45.846Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:46.038Z"}
+{"level":"info","message":"[COUNTER] increase 7","timestamp":"2025-10-29T18:38:46.038Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:46.218Z"}
+{"level":"info","message":"[COUNTER] increase 8","timestamp":"2025-10-29T18:38:46.218Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:46.412Z"}
+{"level":"info","message":"[COUNTER] increase 9","timestamp":"2025-10-29T18:38:46.412Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:46.620Z"}
+{"level":"info","message":"[COUNTER] increase 10","timestamp":"2025-10-29T18:38:46.620Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:46.809Z"}
+{"level":"info","message":"[COUNTER] increase 11","timestamp":"2025-10-29T18:38:46.809Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:47.002Z"}
+{"level":"info","message":"[COUNTER] increase 12","timestamp":"2025-10-29T18:38:47.002Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:48.671Z"}
+{"level":"info","message":"[COUNTER] read 12","timestamp":"2025-10-29T18:38:48.671Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:49.364Z"}
+{"level":"info","message":"[COUNTER] read 12","timestamp":"2025-10-29T18:38:49.364Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T18:38:52.220Z"}
+{"level":"info","message":"[COUNTER] increase 13","timestamp":"2025-10-29T18:38:52.221Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:53.924Z"}
+{"level":"info","message":"[COUNTER] read 13","timestamp":"2025-10-29T18:38:53.924Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-reset'","timestamp":"2025-10-29T18:38:55.336Z"}
+{"level":"info","message":"[COUNTER] zeroed 0","timestamp":"2025-10-29T18:38:55.336Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T18:38:57.117Z"}
+{"level":"info","message":"[COUNTER] read 0","timestamp":"2025-10-29T18:38:57.117Z"}
+{"level":"info","message":"[MAIN] Stopping","timestamp":"2025-10-29T18:39:02.616Z"}
+{"level":"info","message":"[MAIN] Starting","timestamp":"2025-10-29T19:05:35.156Z"}
+{"level":"info","message":"[MAIN] Server listening on port 3000","timestamp":"2025-10-29T19:05:35.176Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T19:05:39.546Z"}
+{"level":"info","message":"[COUNTER] increase 1","timestamp":"2025-10-29T19:05:39.547Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-increase'","timestamp":"2025-10-29T19:05:42.571Z"}
+{"level":"info","message":"[COUNTER] increase 2","timestamp":"2025-10-29T19:05:42.571Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-read'","timestamp":"2025-10-29T19:06:42.538Z"}
+{"level":"info","message":"[COUNTER] read 2","timestamp":"2025-10-29T19:06:42.538Z"}
+{"level":"info","message":"[ENDPOINT] GET '/counter-reset'","timestamp":"2025-10-29T19:09:18.239Z"}
+{"level":"info","message":"[COUNTER] zeroed 0","timestamp":"2025-10-29T19:09:18.239Z"}
+{"level":"info","message":"[MAIN] Stopping","timestamp":"2025-10-29T19:10:43.639Z"}
