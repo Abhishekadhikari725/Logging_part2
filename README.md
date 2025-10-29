@@ -51,4 +51,4 @@ Logs are saved automatically in the logs/ folder:
 | Winston | 3.11.0  |
 
 ## Author
-Abhishek Kadhikari
+Abhishek Adhikari
